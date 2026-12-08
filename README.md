@@ -2,10 +2,10 @@
 
 ## Data Source
 
-**Dataset: **Online Retail II(https://doi.org/10.24432/C5CG6D)
+Dataset: Online Retail II (https://doi.org/10.24432/C5CG6D)
 
-**Author: **Daqing Chen
+Author: Daqing Chen
 
-**Date published: **09/20/2019
+Date published: 09/20/2019
 
-**License: **Creative Commons Attribution 4.0 International (CC BY 4.0)
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
