@@ -24,7 +24,7 @@ Built in Power BI.
 
 ## In this repo
 - **Project PDF:** Full write-up with process maps, 5 Whys and requirements
-- **Power BI file:** The dashboard
-- **Excel file:** The data behind it
+- Power BI file
+- Excel file
 
-**Tools:** Power BI, Excel
+**Tools:** Power BI, Excel, Lucidchart
